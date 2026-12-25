@@ -105,10 +105,7 @@
     "open": "open.webp",
     "hero": "hero.webp",
     "paper": "paper.webp",
-    "frame": "frame.webp",
     "divider": "divider.webp",
-    "corner": "corner.webp",
-    "motif": "motif.webp",
     "frameZone": {
       "top": 0.3,
       "bottom": 0.9,
@@ -128,96 +125,8 @@
       "mehendi": "fn-mehendi.webp",
       "sangeet": "fn-sangeet.webp",
       "wedding": "fn-wedding.webp",
-      "reception": "fn-reception.webp",
-      "engagement": "fn-engagement.webp"
+      "reception": "fn-reception.webp"
     },
-    "venue": "venue.webp",
-    "dress": "dress.webp",
-    "scenes": {
-      "invite": {
-        "file": "scene-invite.webp",
-        "corners": [
-          [
-            0.2025,
-            0.1426
-          ],
-          [
-            0.5293,
-            0.1396
-          ],
-          [
-            0.5312,
-            0.8037
-          ],
-          [
-            0.1992,
-            0.8076
-          ]
-        ]
-      },
-      "welcome": {
-        "file": "scene-welcome.webp",
-        "corners": [
-          [
-            0.2773,
-            0.2292
-          ],
-          [
-            0.7227,
-            0.2285
-          ],
-          [
-            0.7373,
-            0.6582
-          ],
-          [
-            0.2715,
-            0.6608
-          ]
-        ]
-      },
-      "table": {
-        "file": "scene-table.webp",
-        "corners": [
-          [
-            0.0651,
-            0.3984
-          ],
-          [
-            0.2324,
-            0.3936
-          ],
-          [
-            0.2227,
-            0.7842
-          ],
-          [
-            0.0482,
-            0.7881
-          ]
-        ]
-      },
-      "favour": {
-        "file": "scene-favour.webp",
-        "corners": [
-          [
-            0.3252,
-            0.3594
-          ],
-          [
-            0.6777,
-            0.3604
-          ],
-          [
-            0.6758,
-            0.6221
-          ],
-          [
-            0.3213,
-            0.6201
-          ]
-        ]
-      }
-    }
+    "venue": "venue.webp"
   }
 }
